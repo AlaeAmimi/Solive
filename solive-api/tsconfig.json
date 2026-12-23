@@ -3,6 +3,9 @@
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "resolvePackageJsonExports": true,
+    "paths":{
+      "@user/*":["./src/user/*"],
+    },
     "esModuleInterop": true,
     "isolatedModules": true,
     "declaration": true,

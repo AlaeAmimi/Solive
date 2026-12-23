@@ -56,3 +56,11 @@ export interface ApiResponse<T> {
   data: T;
   timestamp: string;
 }
+
+export interface User {
+  id: string;
+  nom: string;
+  email: string;
+  passwordHash: string;
+  role: Role;
+}
